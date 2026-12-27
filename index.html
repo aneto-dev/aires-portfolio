@@ -92,24 +92,25 @@
             A production-style distributed commerce and fulfilment platform built around realistic workflows including ordering, inventory reservation, payments, fulfilment, cancellation, returns and refunds.
           </p>
           <p class="project-description muted">
-            The project is being built in stages so the architecture can grow from real requirements. The focus is on domain boundaries, transactional consistency, asynchronous workflows, idempotency, failure recovery, security, observability and cloud delivery.
+            The project is being built in stages so the architecture can grow from real requirements. It now has a customer shop with checkout, cancellations and returns, plus an operations console for following and fulfilling orders. Payments run against a simulated provider. Security, observability and cloud delivery come next.
           </p>
           <div class="project-tags">
             <span>.NET</span>
             <span>PostgreSQL</span>
             <span>Event-driven workflows</span>
-            <span>OpenTelemetry</span>
+            <span>Next.js</span>
             <span>Docker</span>
           </div>
+          <a class="text-link" href="https://github.com/aneto-dev/switchyard" target="_blank" rel="noopener noreferrer">View Switchyard on GitHub</a>
         </div>
 
         <div class="flagship-progress" aria-label="Switchyard progress">
           <p class="progress-label">Current progress</p>
           <ol>
-            <li class="done"><span>01</span><div><strong>Product and architecture</strong><small>Core domain and platform direction</small></div></li>
-            <li class="done"><span>02</span><div><strong>Workflow consistency</strong><small>Transactions, messaging and recovery model</small></div></li>
-            <li class="done"><span>03</span><div><strong>Security and quality design</strong><small>Identity, threat model, testing and verification gates</small></div></li>
-            <li class="current"><span>04</span><div><strong>v0.1 Foundation</strong><small>Repository, runtime boundaries, local development, tests and CI</small></div></li>
+            <li class="done"><span>01</span><div><strong>v0.1 to v0.4 Core</strong><small>Foundation, order management, inventory reservation and payments</small></div></li>
+            <li class="done"><span>02</span><div><strong>v0.5 to v0.7 Workflows</strong><small>Reliable messaging, fulfilment, cancellation, returns and refunds</small></div></li>
+            <li class="done"><span>03</span><div><strong>v0.8 Customer and operations</strong><small>Customer shop, order pages and operations console</small></div></li>
+            <li class="current"><span>04</span><div><strong>v0.9 Security and observability</strong><small>Access control, telemetry and production hardening</small></div></li>
           </ol>
         </div>
       </article>
